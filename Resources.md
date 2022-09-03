@@ -1,0 +1,24 @@
+Here you can find all the useful resources for clementine development.
+
+# GBA
+* [GBATEK](https://problemkaputt.de/gbatek.htm)
+* [Tonc](https://www.coranac.com/tonc/text/)
+
+## CPU 
+* [ARM7TDMI Technical Reference Manual](https://developer.arm.com/documentation/ddi0210/c/)
+
+## Audio
+* [Belogic](http://belogic.com/gba/)
+
+## Test
+* [GBA Tests](https://github.com/jsmolka/gba-tests)
+
+
+# Rust
+* [The Rust Programming Language](https://doc.rust-lang.org/book/) - (Free - Book)
+* [Easy Rust](https://dhghomon.github.io/easy_rust/Chapter_1.html) (Free - Book and Video)
+* [Programming Rust](https://www.oreilly.com/library/view/programming-rust-2nd/9781492052586/) (Paid - Book)
+
+# Other useful stuff
+* [Oh Boy! Creating a Game Boy Emulator in Rust](https://media.ccc.de/v/rustfest-rome-3-gameboy-emulator)
+* [Awesome Game Boy Development](https://gbdev.io/resources.html#introduction)
