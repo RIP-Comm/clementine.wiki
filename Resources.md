@@ -8,6 +8,7 @@ Here you can find all the useful resources for clementine development.
 * [ARM7TDMI Technical Reference Manual](https://developer.arm.com/documentation/ddi0210/c/)
 * http://bear.ces.cwru.edu/eecs_382/ARM7-TDMI-manual-pt1.pdf
 * http://bear.ces.cwru.edu/eecs_382/ARM7-TDMI-manual-pt2.pdf
+* http://bear.ces.cwru.edu/eecs_382/ARM7-TDMI-manual-pt3.pdf
 
 ## Audio
 * [Belogic](http://belogic.com/gba/)
