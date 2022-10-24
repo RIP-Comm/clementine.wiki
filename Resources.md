@@ -1,7 +1,7 @@
 Here you can find all the useful resources for clementine development.
 
 # GBA
-* [GBATEK](https://problemkaputt.de/gbatek.htm)
+* [GBATEK](https://rust-console.github.io/gbatek-gbaonly/)
 * [Tonc](https://www.coranac.com/tonc/text/)
 
 ## CPU 
