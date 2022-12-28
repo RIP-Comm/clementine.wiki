@@ -16,6 +16,7 @@ Here you can find all the useful resources for clementine development.
 
 ## Test
 * [GBA Tests](https://github.com/jsmolka/gba-tests)
+* [HW tests](https://github.com/nba-emu/hw-test)
 
 
 # Rust
